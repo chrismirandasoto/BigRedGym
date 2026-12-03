@@ -1,0 +1,19 @@
+{
+  "task": "go2stand",
+  "seed": 1,
+  "device": "cuda:0",
+  "backend": "mujoco",
+  "num_envs": 4096,
+  "deterministic": false,
+  "resume": false,
+  "load_run": null,
+  "checkpoint": null,
+  "git_commit": "890a3646e083d93141c80996689f0dccb523fcca",
+  "git_branch": "dev-rom",
+  "git_dirty": false,
+  "python": "3.11.15",
+  "torch": "2.13.0+cu130",
+  "mujoco": "3.11.0",
+  "cpu": "x86_64",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}
