@@ -1,0 +1,58 @@
+{
+  "Robot, log 1 kick 1": {
+    "handover_s_into_kick": 1.45,
+    "handover_pitch_deg": -8.1,
+    "handover_pitch_rate": 1.11,
+    "gave_up_s_after_handover": 0.58,
+    "joints_at_command_limit_per_tick": 5.5,
+    "roll_rate_rms": 1.2,
+    "pitch_rate_rms": 1.14,
+    "max_sideways_lean_deg": 13.8,
+    "delay_ms": 12.0,
+    "correlation": 0.99
+  },
+  "Robot, log 1 kick 2": {
+    "handover_s_into_kick": 1.47,
+    "handover_pitch_deg": -5.7,
+    "handover_pitch_rate": 1.05,
+    "gave_up_s_after_handover": 1.37,
+    "joints_at_command_limit_per_tick": 5.5,
+    "roll_rate_rms": 1.24,
+    "pitch_rate_rms": 0.78,
+    "max_sideways_lean_deg": 7.4,
+    "delay_ms": 12.0,
+    "correlation": 0.99
+  },
+  "Robot, log 2 kick 1": {
+    "handover_s_into_kick": 1.52,
+    "handover_pitch_deg": -0.8,
+    "handover_pitch_rate": 0.99,
+    "gave_up_s_after_handover": 0.48,
+    "joints_at_command_limit_per_tick": 5.1,
+    "roll_rate_rms": 0.93,
+    "pitch_rate_rms": 1.55,
+    "max_sideways_lean_deg": 4.1,
+    "delay_ms": 12.0,
+    "correlation": 0.96
+  },
+  "Staff-trained network (vsim), ran on the robot \u2014 stayed up 0/20": {
+    "handover_s_into_kick": 1.49,
+    "handover_pitch_deg": -4.1,
+    "handover_pitch_rate": 1.02,
+    "gave_up_s_after_handover": 3.67,
+    "joints_at_command_limit_per_tick": 3.6,
+    "roll_rate_rms": 0.43,
+    "pitch_rate_rms": 0.35,
+    "max_sideways_lean_deg": 1.7
+  },
+  "Our network (MuJoCo, Dec07_05-34-30_) \u2014 stayed up 18/20": {
+    "handover_s_into_kick": 1.49,
+    "handover_pitch_deg": -4.1,
+    "handover_pitch_rate": 1.02,
+    "gave_up_s_after_handover": null,
+    "joints_at_command_limit_per_tick": 1.7,
+    "roll_rate_rms": 0.14,
+    "pitch_rate_rms": 0.3,
+    "max_sideways_lean_deg": 1.8
+  }
+}
